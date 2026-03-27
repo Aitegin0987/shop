@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muslim Fast Food Karakol</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+header {
+    background: #ff6600;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background: #222;
+    padding: 10px;
+}
+
+nav button {
+    background: #ff6600;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+nav button:hover {
+    background: #ff8533;
+}
+
+.container {
+    padding: 20px;
+    text-align: center;
+}
+
+.menu-item {
+    background: #222;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 300px;
+}
+
+.phone {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #00ffcc;
+}
+
+footer {
+    margin-top: 20px;
+    padding: 10px;
+    background: #222;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🍔 Muslim Fast Food Karakol
+</header>
+
+<nav>
+<button onclick="showMenu('burger')">Бургер</button>
+<button onclick="showMenu('lavash')">Лаваш</button>
+<button onclick="showMenu('pizza')">Пицца</button>
+</nav>
+
+<div class="container" id="menu">
+    <!-- меню ушул жерде өзгөрөт -->
+</div>
+
+<div class="container">
+    <div class="phone">
+        📞 Байланыш: +996 700 123 456
+    </div>
+</div>
+
+<footer>
+    © 2026 Muslim Fast Food Karakol
+</footer>
+
+<script>
+function showMenu(type) {
+    let menu = document.getElementById("menu");
+
+    if (type === "burger") {
+        menu.innerHTML = `
+            <div class="menu-item">Чизбургер - 150 сом</div>
+            <div class="menu-item">Биг Бургер - 200 сом</div>
+            <div class="menu-item">Дабл Бургер - 250 сом</div>
+            
+        `;
+    }
+
+    if (type === "lavash") {
+        menu.innerHTML = `
+            <div class="menu-item">Тоок лаваш - 180 сом</div>
+            <div class="menu-item">Эт лаваш - 220 сом</div>
+        `;
+    }
+
+    if (type === "pizza") {
+        menu.innerHTML = `
+            <div class="menu-item">Маргарита - 300 сом</div>
+            <div class="menu-item">Пепперони - 400 сом</div>
+        `;
+    }
+}
+
+// башында бургер меню ачылат
+showMenu('burger');
+</script>
+
+</body>
+</html>
